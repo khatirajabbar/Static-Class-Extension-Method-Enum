@@ -1,0 +1,14 @@
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/bin/Debug/net10.0/ConsoleApp14
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/bin/Debug/net10.0/ConsoleApp14.deps.json
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/bin/Debug/net10.0/ConsoleApp14.runtimeconfig.json
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/bin/Debug/net10.0/ConsoleApp14.dll
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/bin/Debug/net10.0/ConsoleApp14.pdb
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/obj/Debug/net10.0/ConsoleApp14.GeneratedMSBuildEditorConfig.editorconfig
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/obj/Debug/net10.0/ConsoleApp14.AssemblyInfoInputs.cache
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/obj/Debug/net10.0/ConsoleApp14.AssemblyInfo.cs
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/obj/Debug/net10.0/ConsoleApp14.csproj.CoreCompileInputs.cache
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/obj/Debug/net10.0/ConsoleApp14.dll
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/obj/Debug/net10.0/refint/ConsoleApp14.dll
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/obj/Debug/net10.0/ConsoleApp14.pdb
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/obj/Debug/net10.0/ConsoleApp14.genruntimeconfig.cache
+/Users/khatira/Desktop/ConsoleApp14/ConsoleApp14/obj/Debug/net10.0/ref/ConsoleApp14.dll
