@@ -1,22 +1,26 @@
-﻿
-namespace ConsoleApp14;
-
+﻿namespace ConsoleApp14;
 
 class Program
 {
     static void Main(string[] args)
     {
-        DebitCard[] debitCards = new DebitCard[5]
-        {
-            new DebitCard { Balance = 10000, BankName = Bank.ABB, Bonus = 500, CardNumber = "1234567890123456", Id = 1 },
-            new DebitCard { Balance = 500, BankName = Bank.Leo, Bonus = 200, CardNumber = "1234567890123456", Id = 1 },
-            new DebitCard { Balance = 1000, BankName = Bank.Kapital, Bonus = 50, CardNumber = "1234567890123456", Id = 1 },
-            new DebitCard { Balance = 800, BankName = Bank.ABB, Bonus = 150, CardNumber = "1234567890123456", Id = 1 },
-            new DebitCard { Balance = 300, BankName = Bank.Leo, Bonus = 250, CardNumber = "1234567890123456", Id = 1 }
-        };
-        
         ICardService cardService = new CardService();
-        Card searchCard = cardService["1234567812345678"];
-        Console.WriteLine(searchCard);
+        DebitCard card1 = new DebitCard { Id = 1, Balance = 500m, BankName = Bank.ABB, CardNumber = "1111222233334444" };
+        DebitCard card2 = new DebitCard { Id = 2, Balance = 1000m, BankName = Bank.Leo, CardNumber = "5555666677778888" };
+        
+        cardService.AddCard(card1);
+        cardService.AddCard(card2);
+        DebitCard duplicateCard = new DebitCard { Id = 3, CardNumber = "1111222233334444" };
+        bool isAdded = cardService.AddCard(duplicateCard); 
+
+        if (isAdded) 
+            Console.WriteLine("Card added.");
+        else 
+            Console.WriteLine("Card is already in the system. It can't be added.");
+        Card searchCard = cardService["1111222233334444"];
+        if (searchCard != null)
+         {
+            Console.WriteLine($"Balance of founded card: {searchCard.Balance} AZN");
+         }
     }
 }

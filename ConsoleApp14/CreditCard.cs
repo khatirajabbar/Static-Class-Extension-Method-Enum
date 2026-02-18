@@ -1,6 +1,6 @@
 namespace ConsoleApp14;
 
-public class CreditCard : Card
+public sealed class CreditCard : Card
 {   
     private decimal _limit;
     public decimal Limit 
@@ -14,7 +14,7 @@ public class CreditCard : Card
             _limit = value;
         } 
     }
-    override public bool WithDraw(decimal amount)
+   public override bool WithDraw(decimal amount)
     {
         if (Balance >= amount)
         {
@@ -23,9 +23,9 @@ public class CreditCard : Card
         }
         else if (Balance + Limit >= amount)
         {
-            amount -= Balance;
+            decimal diff = amount - Balance;
             Balance = 0;
-            Limit -= amount;
+            Limit -= diff;
             return true;
         }
         return false;

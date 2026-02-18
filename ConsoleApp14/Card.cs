@@ -10,11 +10,11 @@ public abstract class Card
 
     public string CardNumber
     {
-        get { return _cardNumber; }
+        get => _cardNumber;
         set
         {
             if (value.Length == 16) _cardNumber = value;
-            else Console.WriteLine("Invalid card number.");
+            else throw new ("Invalid card number.");
         }
         
     }

@@ -1,6 +1,6 @@
 namespace ConsoleApp14;
 
-public class DebitCard : Card
+public sealed class DebitCard : Card
 {
     public override bool WithDraw(decimal amount)
     {
